@@ -1,0 +1,46 @@
+{
+  "name": "svns-website",
+  "version": "1.0.0",
+  "description": "A stunning cyberpunk landing page template with Three.js 3D effects and GSAP animations",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -l 3000",
+    "dev": "npx serve -l 3000",
+    "preview": "open http://localhost:3000 && npx serve -l 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/svns-website.git"
+  },
+  "keywords": [
+    "landing-page",
+    "template",
+    "cyberpunk",
+    "neon",
+    "three-js",
+    "threejs",
+    "gsap",
+    "animation",
+    "modern",
+    "dark-theme",
+    "glass-morphism",
+    "webgl",
+    "3d",
+    "responsive",
+    "html-template",
+    "css-template",
+    "portfolio",
+    "agency",
+    "startup"
+  ],
+  "author": "SVNS",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/svns-website/issues"
+  },
+  "homepage": "https://github.com/yourusername/svns-website#readme",
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
